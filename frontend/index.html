@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homelab</title>
+
+</head>
+<body>
+<div class="container">
+    <header>
+        <div>
+            <h1>Home<span>lab</span></h1>
+        </div>
+        <div id="clock"></div>
+    </header>
+
+    <p class="section-title">Infrastruktura i administracja</p>
+    <div class="grid">
+
+        <a class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/argo-cd.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">ArgoCD</span>
+            </div>
+        </a>
+
+
+        <a class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/grafana.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">Grafana</span>
+            </div>
+        </a>
+    </div>
+
+    <p class="section-title">Aplikacje</p>
+    <div class="grid">
+        <a class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nextcloud.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">Nextcloud</span>
+            </div>
+
+        </a>
+        <a class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/pi-hole.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">Pi-hole</span>
+            </div>
+        </a>
+        <a href="https://github.com/S0meRandom" target="_blank" rel="noopener noreferrer" class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/github-light.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">GitHub</span>
+            </div>
+        </a>
+    </div>
+    <p class="section-title">Social media</p>
+    <div class="grid">
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/twitter.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">Twitter</span>
+            </div>
+        </a>
+
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/youtube.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">YouTube</span>
+            </div>
+        </a>
+
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="card">
+            <img
+                    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/instagram.svg"
+                    alt=""
+                    class="card-icon"
+            />
+            <div class="card-top">
+                <span class="card-title">Instagram</span>
+            </div>
+        </a>
+    </div>
+</div>
+
+<script>
+    function updateClock() {
+        const now = new Date();
+        document.getElementById("clock").textContent = now.toLocaleString("pl-PL", {
+            weekday: "long",
+            day: "2-digit",
+            month: "2-digit",
+            year: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+        });
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+</script>
+</body>
+</html>
