@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: hlpage
-          image: s0merandom/hlpage
+          image: s0merandom/hlpage:latest
           ports:
             - containerPort: 80
           imagePullPolicy: Always
