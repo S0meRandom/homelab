@@ -17,6 +17,6 @@ jobs:
           DOCKER_USER: ${{ secrets.DOCKERHUB_USERNAME }}
           DOCKER_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
         run: |
-          echo "$DOCKER_TOKEN" | docker login -u "$DOCKER_USER" --password-stdin
+          echo "$DOCKER_TOKEN" | docker login -u "$DOCKER_USERNAME" --password-stdin
           docker build -t s0merandom/hlpage:latest ./frontend
           docker push s0merandom/hlpage:latest
